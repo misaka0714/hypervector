@@ -1,0 +1,18 @@
+tools/eval/CMakeLists.txt
+  h_3e630416b0ad49 19-27
+tools/eval/artifact_fingerprint.cpp
+  h_3e630416b0ad49 19,25-28,172-231,233-235,264
+tools/eval/main.cpp
+  h_3e630416b0ad49 74,116-118,311-312,507-512,834-860,863-869,919-921
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "80f0a82e8a986bdba2a926a1e68dcc29a70e6fcc",
+  "prompts": {},
+  "humans": {
+    "h_3e630416b0ad49": {
+      "author": "baoyuan <129934985+misaka0714@users.noreply.github.com>"
+    }
+  }
+}
